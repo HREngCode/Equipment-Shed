@@ -1,7 +1,8 @@
 
-import type { Sport } from '@/types';
+import { Sport } from '@/types';
+import type { Sport as SportType } from '@/types';
 
-export const SPORTS_EQUIPMENT: Record<Sport, string[]> = {
+export const SPORTS_EQUIPMENT: Record<SportType, string[]> = {
   [Sport.Baseball]: [
     "Helmet", "Pants", "Cleats", "Bat", "Baseball Glove", "Hitting Gloves", "Equipment Bag"
   ],
