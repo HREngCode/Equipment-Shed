@@ -16,7 +16,7 @@ interface AppContextType {
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
-const LOCAL_STORAGE_KEY = 'gearupLockerAthletes';
+const LOCAL_STORAGE_KEY = 'theEquipmentShedAthletes';
 
 export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
   const [athletes, setAthletes] = useState<Athlete[]>([]);

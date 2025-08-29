@@ -1,4 +1,4 @@
-# **App Name**: GearUp Locker
+# **App Name**: The Equipment Shed
 
 ## Core Features:
 

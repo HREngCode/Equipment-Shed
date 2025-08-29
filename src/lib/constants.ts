@@ -14,4 +14,4 @@ export const SPORTS_EQUIPMENT: Record<SportType, string[]> = {
   ],
 };
 
-export const APP_NAME = "GearUp Locker";
+export const APP_NAME = "The Equipment Shed";

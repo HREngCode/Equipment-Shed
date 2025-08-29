@@ -16,7 +16,7 @@ export default function MainLayout({ children }: MainLayoutProps) {
         {children}
       </main>
       <footer className="bg-card border-t border-border py-6 text-center text-muted-foreground">
-        <p>&copy; {new Date().getFullYear()} GearUp Locker. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} The Equipment Shed. All rights reserved.</p>
       </footer>
       <Toaster />
     </div>
